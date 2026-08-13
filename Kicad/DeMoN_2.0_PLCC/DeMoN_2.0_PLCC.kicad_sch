@@ -7897,6 +7897,12 @@
 		(uuid "29707d5c-6676-40b6-8a16-13ec561df2f0")
 	)
 	(junction
+		(at 524.51 322.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c7cedaf-1db8-48c8-aaa8-779d20b03a38")
+	)
+	(junction
 		(at 439.42 322.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7925,6 +7931,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44287854-3be5-441e-9c84-3d7831976098")
+	)
+	(junction
+		(at 524.51 351.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47f88b1b-a5f0-4ded-8b78-3af1423b7e1a")
 	)
 	(junction
 		(at 511.81 351.79)
@@ -9702,6 +9714,16 @@
 	)
 	(wire
 		(pts
+			(xy 524.51 351.79) (xy 538.48 351.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46be3ffb-ee58-4b2c-a62b-f9354fbd01b1")
+	)
+	(wire
+		(pts
 			(xy 236.22 267.97) (xy 229.87 267.97)
 		)
 		(stroke
@@ -10639,6 +10661,16 @@
 			(type default)
 		)
 		(uuid "84b243d5-ac66-4e49-886d-dca091185d4f")
+	)
+	(wire
+		(pts
+			(xy 538.48 322.58) (xy 538.48 334.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84b3eff1-dbcd-45a8-b662-283e24c620a2")
 	)
 	(wire
 		(pts
@@ -12462,6 +12494,16 @@
 	)
 	(wire
 		(pts
+			(xy 524.51 322.58) (xy 538.48 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2e451c3-b3f6-42aa-803f-35bc13a1319e")
+	)
+	(wire
+		(pts
 			(xy 455.93 242.57) (xy 462.28 242.57)
 		)
 		(stroke
@@ -12629,6 +12671,16 @@
 			(type default)
 		)
 		(uuid "fd0c2317-60e6-4810-ae3d-bd632219227c")
+	)
+	(wire
+		(pts
+			(xy 538.48 351.79) (xy 538.48 341.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd41b3e4-1d22-4fea-aaba-87e093b0f15b")
 	)
 	(wire
 		(pts
@@ -13170,6 +13222,16 @@
 		)
 		(uuid "306b4642-9d30-40e4-8551-e05aadb5e753")
 	)
+	(label "D-"
+		(at 378.46 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30746ca0-41fa-4a5e-9259-a8685f3bd778")
+	)
 	(label "~{RST}"
 		(at 494.03 207.01 180)
 		(effects
@@ -13429,6 +13491,16 @@
 			(justify left bottom)
 		)
 		(uuid "442f5063-bf85-460b-9fbf-a8c7f9783835")
+	)
+	(label "D+"
+		(at 378.46 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "446ac71e-a477-40a7-9dac-485d5f3b901c")
 	)
 	(label "A8"
 		(at 455.93 260.35 0)
@@ -15705,6 +15777,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C5143397"
+			(at 486.41 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "B7"
 			(uuid "06e6c2bc-a390-4d86-af79-270a20b541ea")
 		)
@@ -15792,7 +15873,7 @@
 				)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "LL4148"
 			(at 85.09 176.53 0)
 			(effects
 				(font
@@ -15800,7 +15881,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 85.09 180.34 0)
 			(effects
 				(font
@@ -15889,7 +15970,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 438.4548 341.63 0)
 			(effects
 				(font
@@ -15909,6 +15990,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 439.42 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 443.23 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16033,7 +16123,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 392.1252 95.25 0)
 			(effects
 				(font
@@ -16053,6 +16143,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 391.16 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1567"
+			(at 395.478 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16104,7 +16203,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 171.958 205.74 90)
 			(effects
 				(font
@@ -16124,6 +16223,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 170.18 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 172.72 207.0101 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16384,7 +16492,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 119.38 83.058 90)
 			(effects
 				(font
@@ -16404,6 +16512,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 119.38 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 119.38 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16451,7 +16568,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 516.89 208.788 90)
 			(effects
 				(font
@@ -16470,6 +16587,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 516.89 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 516.89 207.01 0)
 			(effects
 				(font
@@ -16595,6 +16721,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2065530"
+			(at 297.18 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -16729,7 +16864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 87.63 107.188 90)
 			(effects
 				(font
@@ -16749,6 +16884,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 87.63 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 87.63 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16800,7 +16944,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 359.1052 334.01 0)
 			(effects
 				(font
@@ -16820,6 +16964,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 358.14 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 354.33 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16867,7 +17020,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 506.73 213.868 90)
 			(effects
 				(font
@@ -16894,6 +17047,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 506.984 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ffdf9385-85e1-4fc1-882b-e8e50fa16ff6")
 		)
@@ -16904,6 +17066,85 @@
 			(project ""
 				(path "/962bcb23-0a98-4470-993b-5a82f4a13977"
 					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 538.48 337.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46429c20-c675-48ec-93ed-06ce0c5b2052")
+		(property "Reference" "C18"
+			(at 542.29 335.6609 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 542.29 338.2009 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 539.4452 341.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 538.48 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 538.48 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C13585"
+			(at 542.29 335.6609 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7992739a-9d57-4646-a10e-08ff3eb7429f")
+		)
+		(pin "1"
+			(uuid "1d282680-dbfa-4a87-a49d-d0656f3d5b55")
+		)
+		(instances
+			(project "DeMoN_2.0_PLCC"
+				(path "/962bcb23-0a98-4470-993b-5a82f4a13977"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -17004,7 +17245,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 427.6852 334.01 0)
 			(effects
 				(font
@@ -17024,6 +17265,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 426.72 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 422.91 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17073,7 +17323,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 370.5352 86.36 0)
 			(effects
 				(font
@@ -17093,6 +17343,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 369.57 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 373.888 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17141,7 +17400,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 87.63 152.7048 0)
 			(effects
 				(font
@@ -17161,6 +17420,15 @@
 		)
 		(property "Description" "Polarized capacitor"
 			(at 83.82 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1848"
+			(at 82.931 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17212,7 +17480,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 376.8852 334.01 0)
 			(effects
 				(font
@@ -17232,6 +17500,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 375.92 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 372.11 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17282,7 +17559,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 357.378 208.28 90)
 			(effects
 				(font
@@ -17302,6 +17579,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 355.6 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 353.06 209.5501 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17352,7 +17638,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 483.5652 341.63 0)
 			(effects
 				(font
@@ -17372,6 +17658,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 482.6 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 486.41 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17420,7 +17715,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 396.24 118.618 90)
 			(effects
 				(font
@@ -17440,6 +17735,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 396.24 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2909343"
+			(at 396.24 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17686,7 +17990,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 452.4248 341.63 0)
 			(effects
 				(font
@@ -17706,6 +18010,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 453.39 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 457.2 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17830,6 +18143,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2065530"
+			(at 105.41 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -17965,7 +18287,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 406.0952 116.84 0)
 			(effects
 				(font
@@ -17985,6 +18307,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 405.13 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1567"
+			(at 409.448 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18062,6 +18393,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C7575"
+			(at 65.6433 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "7"
 			(uuid "74a28b0a-23a5-44d0-9ecc-4f4c5b057230")
 		)
@@ -18123,7 +18463,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 93.218 172.72 90)
 			(effects
 				(font
@@ -18143,6 +18483,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 91.44 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 93.98 171.4499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18193,7 +18542,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 498.8052 341.63 0)
 			(effects
 				(font
@@ -18213,6 +18562,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 497.84 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 501.65 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18261,7 +18619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 384.81 116.078 90)
 			(effects
 				(font
@@ -18281,6 +18639,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 384.81 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2909343"
+			(at 384.81 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18332,7 +18699,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 394.6652 334.01 0)
 			(effects
 				(font
@@ -18352,6 +18719,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 393.7 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 389.89 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18400,7 +18776,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 403.86 304.038 90)
 			(effects
 				(font
@@ -18420,6 +18796,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 403.86 302.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 403.86 295.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18540,7 +18925,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 523.5448 334.01 0)
 			(effects
 				(font
@@ -18560,6 +18945,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 524.51 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 528.32 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18610,7 +19004,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 59.3852 238.76 0)
 			(effects
 				(font
@@ -18630,6 +19024,15 @@
 		)
 		(property "Description" "Polarized capacitor"
 			(at 58.42 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C13585"
+			(at 62.23 232.7909 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18678,7 +19081,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 391.16 302.26 0)
 			(effects
 				(font
@@ -18698,6 +19101,15 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 391.16 302.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 389.5725 295.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18745,7 +19157,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 516.89 108.712 90)
 			(effects
 				(font
@@ -18765,6 +19177,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 516.89 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 516.382 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18815,7 +19236,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 512.7752 341.63 0)
 			(effects
 				(font
@@ -18835,6 +19256,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 511.81 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 515.62 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19610,7 +20040,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 467.6648 341.63 0)
 			(effects
 				(font
@@ -19630,6 +20060,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 468.63 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 472.44 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19678,7 +20117,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 455.93 117.348 90)
 			(effects
 				(font
@@ -19698,6 +20137,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 455.93 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 455.93 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20191,7 +20639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 363.22 213.36 0)
 			(effects
 				(font
@@ -20211,6 +20659,15 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 363.22 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 364.8075 219.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20262,7 +20719,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 411.1752 334.01 0)
 			(effects
 				(font
@@ -20282,6 +20739,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 410.21 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 406.4 336.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20332,7 +20798,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 385.318 209.55 90)
 			(effects
 				(font
@@ -20352,6 +20818,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 383.54 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 381 210.8201 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20489,6 +20964,15 @@
 		)
 		(property "Description" "Full Speed USB to 8-Bit FIFO, SSOP-24"
 			(at 359.41 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2651872"
+			(at 359.8067 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
